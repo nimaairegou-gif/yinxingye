@@ -98,7 +98,7 @@ $("dk").innerHTML=["#f5c85b","#ff94b8","#6cd6ff","#ffe29b"].map((c,i)=>`<button 
 
 const m0={tree:0,heart:1,galaxy:2,gift:3}[Q.get("mode")]||0,ln0=Q.get("lanterns")==="1"?1:0;
 
-const S={th:+Q.get("theme")||0,md:m0,to:Q.get("to")||"银杏叶",fr:Q.get("from")||"宸",msg:Q.get("msg")||"愿这棵由星尘点亮的圣诞树，\n把冬夜所有的星光、烟花与温柔，\n都悄悄送到你身边。",ry:.35,rx:.14,vy:0,zm:1,dr:0,mv:0,lx:0,ly:0,lt:0,mc:[0,m0===1?1:0,m0===2?1:0,m0===3?1:0],ld:0,ldT:0,ln:ln0,lnC:ln0,mu:0};
+const S={th:+Q.get("theme")||0,md:m0,to:Q.get("to")||"银杏叶",fr:Q.get("from")||"宸",msg:Q.get("msg")||"文运昌盛，金榜题名，\n早睡早起身体好，晚睡晚起没烦恼，\n考的全会蒙的全对。",ry:.35,rx:.14,vy:0,zm:1,dr:0,mv:0,lx:0,ly:0,lt:0,mc:[0,m0===1?1:0,m0===2?1:0,m0===3?1:0],ld:0,ldT:0,ln:ln0,lnC:ln0,mu:0};
 
 const sy=()=>{document.documentElement.style.setProperty("--a",TH[S.th][0]);$("to").textContent="To "+S.to;for(const e of $("dk").children){const d=e.dataset;e.classList.toggle("o",d.t?+d.t===S.th:d.m?+d.m===S.md:d.a==="2"?!!S.ln:d.a==="4"?!!S.mu:false);}};sy();
 
